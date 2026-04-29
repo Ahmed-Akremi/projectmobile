@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Projettp</string>
+
+    <string name="loading">Chargement…</string>
+
+    <string name="login_title">Connexion</string>
+    <string name="signup_title">Inscription</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="new_password_optional">Nouveau mot de passe (optionnel)</string>
+    <string name="full_name">Nom complet</string>
+    <string name="role">Rôle</string>
+
+    <string name="login">Se connecter</string>
+    <string name="signup">S’inscrire</string>
+    <string name="logout">Déconnexion</string>
+
+    <string name="go_signup">Créer un compte</string>
+    <string name="go_login">J’ai déjà un compte</string>
+
+    <string name="welcome">Tableau de bord</string>
+    <string name="welcome_user">Bienvenue %1$s (%2$s)</string>
+
+    <string name="profile">Profil</string>
+    <string name="courses">Cours (CRUD)</string>
+
+    <string name="search">Rechercher</string>
+    <string name="search_hint">Rechercher par titre…</string>
+
+    <string name="add_course">Ajouter un cours</string>
+    <string name="edit_course">Modifier le cours</string>
+    <string name="course_detail">Détail du cours</string>
+    <string name="course_title">Titre du cours</string>
+    <string name="course_description">Description</string>
+
+    <string name="save">Enregistrer</string>
+    <string name="back">Retour</string>
+    <string name="edit">Modifier</string>
+    <string name="delete">Supprimer</string>
+
+    <string name="saved_ok">Enregistré</string>
+    <string name="deleted_ok">Supprimé</string>
+    <string name="profile_saved">Profil mis à jour</string>
+
+    <string name="error_fill_all">Veuillez remplir tous les champs</string>
+    <string name="error_login">Email ou mot de passe incorrect</string>
+    <string name="error_signup_email">Email déjà utilisé</string>
+    <string name="error_password_short">Mot de passe trop court (min 4)</string>
+    <string name="error_generic">Une erreur est survenue</string>
+
+    <string name="role_etudiant_label">Etudiant</string>
+    <string name="role_formateur_label">Formateur</string>
+</resources>

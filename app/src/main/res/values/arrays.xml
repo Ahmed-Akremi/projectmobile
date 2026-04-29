@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="roles_array">
+        <item>@string/role_etudiant_label</item>
+        <item>@string/role_formateur_label</item>
+    </string-array>
+</resources>
